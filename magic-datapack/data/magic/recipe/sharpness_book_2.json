@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "magic_sharpness_books",
+ "pattern": [
+  "SSS",
+  "SBS",
+  "SSS"
+ ],
+ "key": {
+  "S": "minecraft:iron_sword",
+  "B": {
+   "neoforge:ingredient_type": "neoforge:components",
+   "items": "minecraft:enchanted_book",
+   "components": {
+    "minecraft:item_name": {
+     "text": "空的附魔书",
+     "color": "light_purple"
+    },
+    "minecraft:lore": [
+     {
+      "text": "尚未铭刻任何附魔",
+      "color": "dark_gray",
+      "italic": false
+     }
+    ],
+    "minecraft:custom_data": {
+     "magic:blank_book": 1
+    },
+    "minecraft:enchantment_glint_override": true
+   }
+  }
+ },
+ "result": {
+  "id": "minecraft:enchanted_book",
+  "count": 1,
+  "components": {
+   "minecraft:stored_enchantments": {
+    "minecraft:sharpness": 2
+   }
+  }
+ }
+}

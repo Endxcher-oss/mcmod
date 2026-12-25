@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "has_item": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "#minecraft:fishes"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "magic:respiration_book"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_item",
+   "has_the_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "magic:respiration_book"
+  ]
+ }
+}

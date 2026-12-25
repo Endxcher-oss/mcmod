@@ -1,0 +1,45 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " F ",
+  "IBK",
+  " P "
+ ],
+ "key": {
+  "F": "#minecraft:fishes",
+  "I": "minecraft:ink_sac",
+  "K": "minecraft:kelp",
+  "B": {
+   "neoforge:ingredient_type": "neoforge:components",
+   "items": "minecraft:enchanted_book",
+   "components": {
+    "minecraft:item_name": {
+     "text": "空的附魔书",
+     "color": "light_purple"
+    },
+    "minecraft:lore": [
+     {
+      "text": "尚未铭刻任何附魔",
+      "color": "dark_gray",
+      "italic": false
+     }
+    ],
+    "minecraft:custom_data": {
+     "magic:blank_book": 1
+    },
+    "minecraft:enchantment_glint_override": true
+   }
+  },
+  "P": "#minecraft:pickaxes"
+ },
+ "result": {
+  "id": "minecraft:enchanted_book",
+  "count": 1,
+  "components": {
+   "minecraft:stored_enchantments": {
+    "minecraft:aqua_affinity": 1
+   }
+  }
+ }
+}
